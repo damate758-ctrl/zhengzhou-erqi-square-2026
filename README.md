@@ -85,7 +85,7 @@
 | 11 | `CAM_11_Asia_LED` | (−40.0, −58.5, 2.0) | 21.0 mm | 亚细亚三面 LED、苏宁易购红屏与下沉花园前景 |
 | 12 | `CAM_12_Northwest_Corner` | (−82.0, 30.0, 2.2) | 19.0 mm | 西北角：古塔、商城大厦、地铁口与 LED 同框 |
 
-所有成品图位于 [`renders/`](renders/)：12 张 1080p（PNG + JPG）、2 张 1440p 主视觉、十二机位总览、机位结构图、漫游视频。
+所有成品图位于 [`renders/`](renders/)：12 张 1080p JPG、2 张 1440p 主视觉 JPG、十二机位总览、机位结构图、10 秒漫游视频。原始无损 PNG 渲染保留在完整本地交付包中；为控制仓库体积，GitHub 仓库以高画质 JPG（quality 93–94）呈现截图，复现脚本可重新输出 PNG。
 
 ---
 
@@ -238,9 +238,9 @@ zhengzhou-erqi-square-2026/
 ├── blend/
 │   └── Zhengzhou_Erqi_Square_2026.blend      # Blender 5.0 工程（贴图已打包）
 ├── renders/
-│   ├── HERO_01_Erqi_Tower_South_Front_1440p.jpg / .png
-│   ├── HERO_02_Dehua_Street_1440p.jpg / .png
-│   ├── 01…12 *.jpg / *.png                   # 12 个 1080p 机位成品
+│   ├── HERO_01_Erqi_Tower_South_Front_1440p.jpg   # 主视觉 2560×1440
+│   ├── HERO_02_Dehua_Street_1440p.jpg
+│   ├── 01…12 *.jpg                           # 12 个 1080p 机位成品
 │   ├── 00_Overview_Contact_Sheet.jpg         # 十二机位总览
 │   ├── site_plan.png                         # 机位与空间结构图
 │   └── Erqi_Square_2026_Walkthrough.mp4      # 10 秒漫游
